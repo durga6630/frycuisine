@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Foodblogger - Trending, Global &amp; Healthy Food</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-surface": "#e2e2e6",
+                "surface-container-low": "#1a1c1f",
+                "inverse-on-surface": "#2f3034",
+                "surface-variant": "#333538",
+                "error-container": "#93000a",
+                "surface-container-lowest": "#0c0e11",
+                "error": "#ffb4ab",
+                "primary-container": "#f28c28",
+                "tertiary": "#c9c6bf",
+                "on-primary-fixed-variant": "#6e3900",
+                "tertiary-fixed": "#e5e2db",
+                "on-secondary-fixed": "#151d1f",
+                "surface-dim": "#111316",
+                "secondary": "#c0c8ca",
+                "secondary-fixed-dim": "#c0c8ca",
+                "on-secondary": "#2a3234",
+                "on-error": "#690005",
+                "secondary-fixed": "#dce4e6",
+                "on-secondary-container": "#b1babc",
+                "surface-bright": "#37393d",
+                "on-primary": "#4d2600",
+                "inverse-primary": "#914d00",
+                "surface-container-high": "#282a2d",
+                "outline": "#a38c7c",
+                "outline-variant": "#554336",
+                "primary": "#ffb77d",
+                "on-tertiary": "#31312b",
+                "tertiary-fixed-dim": "#c9c6bf",
+                "on-background": "#e2e2e6",
+                "surface-tint": "#ffb77d",
+                "surface-container": "#1e2023",
+                "primary-fixed-dim": "#ffb77d",
+                "on-tertiary-fixed": "#1c1c17",
+                "on-error-container": "#ffdad6",
+                "on-primary-container": "#5d2f00",
+                "secondary-container": "#424a4d",
+                "tertiary-container": "#a7a59e",
+                "on-primary-fixed": "#2f1500",
+                "on-tertiary-fixed-variant": "#474741",
+                "surface-container-highest": "#333538",
+                "on-surface-variant": "#dbc2b0",
+                "background": "#111316",
+                "inverse-surface": "#e2e2e6",
+                "primary-fixed": "#ffdcc3",
+                "on-secondary-fixed-variant": "#40484a",
+                "surface": "#111316",
+                "on-tertiary-container": "#3b3b36"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "container-max": "1280px",
+                "margin-desktop": "64px",
+                "unit": "8px",
+                "margin-mobile": "16px",
+                "gutter": "24px"
+        },
+        "fontFamily": {
+                "headline-lg": [
+                        "Playfair Display"
+                ],
+                "label-sm": [
+                        "Work Sans"
+                ],
+                "label-lg": [
+                        "Work Sans"
+                ],
+                "display-lg": [
+                        "Playfair Display"
+                ],
+                "display-lg-mobile": [
+                        "Playfair Display"
+                ],
+                "display-md": [
+                        "Playfair Display"
+                ],
+                "body-lg": [
+                        "Work Sans"
+                ],
+                "body-md": [
+                        "Work Sans"
+                ],
+                "headline-md": [
+                        "Playfair Display"
+                ]
+        },
+        "fontSize": {
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "500"
+                        }
+                ],
+                "label-lg": [
+                        "14px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "display-lg-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "display-md": [
+                        "36px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "1.4",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-background dark:bg-background border-b border-outline-variant docked full-width top-0 z-50">
+<div class="flex flex-col items-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-4">
+<div class="flex items-center justify-between w-full mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant_menu</span>
+<span class="font-display-lg text-display-lg text-on-surface tracking-tighter">Foodblogger</span>
+</div>
+<div class="flex items-center bg-surface-variant/30 rounded-full px-4 py-2 border border-outline-variant/50 w-64 md:w-80">
+<span class="material-symbols-outlined text-on-surface-variant mr-2">search</span>
+<input class="bg-transparent border-none outline-none text-on-surface placeholder-on-surface-variant/50 w-full font-label-lg text-label-lg focus:ring-0 p-0" placeholder="Search..." type="text"/>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-on-surface ml-2">close</button>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-6 lg:gap-8 w-full justify-center overflow-x-auto pb-2 scrollbar-hide">
+<a class="text-primary border-b-2 border-primary pb-1 font-label-lg text-label-lg whitespace-nowrap active:scale-[0.98]" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">Trending food</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">Recipes</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">World cuisine</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">Street food</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">Diet &amp; healthy</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">Food blog</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">About</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-colors font-label-lg text-label-lg whitespace-nowrap px-2 py-1 rounded" href="#">Contact</a>
+</nav>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[614px] md:min-h-[819px] flex items-center justify-start bg-surface-dim overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-20">
+<img alt="Dark textured background with scattered spices and fresh ingredients." class="w-full h-full object-cover" data-alt="A dark, high-contrast overhead shot of a premium slate kitchen counter scattered with vibrant saffron, fresh herbs, scattered peppercorns, and rustic wooden utensils. The lighting is dramatic and moody, emphasizing the textures of the stone and ingredients, creating a sophisticated culinary editorial atmosphere. The overall palette is dominated by deep charcoal blacks and vibrant earthy reds and oranges." src="https://lh3.googleusercontent.com/aida/ADBb0uhCzE4qYGqx6MgpBhyA1uMTJlVlP8WODa_goNf5dy6JKpHv7TbpT5iHzEoCH9d-apgI6HP2IcnNakCjxnKcpIb5Tnyuhr8uzbwmvPsjPQSHXhA692ejqxnRr8-5rc8n8QVtSbbU0pj88buVzCCg3yr0fq19lmdmLAoHS456uHg2ss4Qg5OE_-_gaQtj1pjp2DmlvHQi72hzUx_sLmGKy-Tbj1_mKFJMuD-B5sxR4HrI8dDNaxleySQydEE"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-32">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary-container mb-6 drop-shadow-md">
+          Explore Trending, Global &amp; Healthy Food at Foodblogger
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface mb-10 italic opacity-90 leading-relaxed max-w-xl">
+          From viral food trends and world-famous dishes to healthy diets and easy recipes — everything about food in one place.
+        </p>
+<div class="flex flex-wrap gap-4">
+<button class="group flex items-center justify-between gap-4 px-6 py-3 rounded-full border border-on-surface text-on-surface hover:bg-on-surface hover:text-background transition-all duration-300 font-label-lg text-label-lg">
+<span>World cuisine</span>
+<span class="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">arrow_circle_right</span>
+</button>
+<button class="group flex items-center justify-between gap-4 px-6 py-3 rounded-full border border-on-surface text-on-surface hover:bg-on-surface hover:text-background transition-all duration-300 font-label-lg text-label-lg">
+<span>Diet Food</span>
+<span class="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">arrow_circle_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Food Section -->
+<section class="w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24 bg-surface-container-lowest">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface uppercase tracking-widest inline-block relative">
+        TRENDING FOOD RIGHT NOW
+        <span class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-primary-container rounded-full"></span>
+</h2>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+<!-- Card 1 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-[3/4]">
+<img alt="Artisan Sourdough bread" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgI3P5WgY5Dr73n3maiqxgSoVR-4b37xP09hZidX_5iVxIj8WBaNpr3UKwgojYC9DCUzAxOyAWyPJwRqHkOd75IoDSKDoXwZgPJK9kDqUN3vdVEe3WR9P2ZXIBaguHXBLjiCR9xQ373F_zrvA5C6bmP7qkxX2D9Oyt8OzUxH1rQPmdudD5tY8_T9nZwSDxSub-3gY1kE9G4pdyiEbNL4NOCwVtiyc6ow1_wE1JDeTZOucYda0AXJ2efMRo1fgBUwxP3t46KSDPtXs"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">May</span>
+<span class="block text-lg font-bold">24</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Baking, Recipes</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Artisan Sourdough</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>Mastering the perfect crust and crumb takes time, but the reward is a deeply flavorful, crusty loaf that elevates any meal.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-square">
+<img alt="Summer Berry Tart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjQ7wRept8LXr1u0YouQHwQwtGeYRcyYwRIcinnQ83yy8F2ZMK8e4mAvFnfh5D3bu653j8_Lz7HpyZeVFNUW4ZbzHLJyxCMzFlPbFjpK-c5cLwE-Qk0_kK-oRps6tZsXtROG1qStEzkdoqyvbkBVW6oewk-eFskFHotqvBosPYSwUWb0MEwS5d2JnzXLlAKIJCmqyit_YFWS3HNUQEtk7ePOflFrKfsQSO1d74ovz8MoHLDMArQFN4pT4ZC9L-aIrGRQMO6GCfHEM"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Jun</span>
+<span class="block text-lg font-bold">12</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Desserts, Seasonal</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Summer Berry Tart</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>A crisp buttery pastry filled with rich vanilla custard and topped with a vibrant array of fresh summer berries.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-[4/3]">
+<img alt="Classic Beef Bourguignon" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJpCu93cFcvs0bDlDcc3vO-f-yHnAV8Wz2OGSqhzI-Rj3czpl6fX3yccpcV4ogK8aTfST8CHroK2XvGUZIUP4kVf-lyq--SS-t5PNHS_xF75FbtOzG3mfTU4H7O4qHvrv_vEvgXJY_QRXQRCICo7qnNppzIwlbpXHLQfZ02JmYrTwq5F80VGq5lOeNdnlV7T_rMryGoW_kaE1RvwYD0DjLD4RikyYoAez1VahapkTZh_j1UlehNZpOOnLkkGy8CNBSmOLQAzrR6ts"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Jul</span>
+<span class="block text-lg font-bold">05</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">French, Dinner</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Classic Beef Bourguignon</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>Slow-cooked beef stewed in red wine with pearl onions and mushrooms. A hearty, comforting classic.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-[2/3]">
+<img alt="Vibrant Matcha Latte" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqCCzFIVUXQd6-_Tbr-eU4aMRbFjFZ0EJC35qvV01xRmj5qVdxzi40wlqnuAwJYkqsJtHAitsD3dmL6iCAdAVE0TRltbsiz7m3h6pGhyzlF_wBisJwQL26ZnUd6QYFeAP9gYxhTnnRNtUobADjoVmEn3dE63WmLv3sOqsGClSxfBCf9a5v-b0LTba-BlkZLWKIrfRy3biv8iKWLYgbSS-qVNNRXMREorIos-vbZSxYwYtePTz8hUs31JM4Q0ieHodUbp1KuVpzpAk"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Aug</span>
+<span class="block text-lg font-bold">18</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Drinks, Wellness</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Vibrant Matcha Latte</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>An energizing blend of ceremonial grade matcha and frothy oat milk, perfect for a mindful morning routine.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-[4/3]">
+<img alt="Rustic Tomato Galette" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL0yuqSKC3P9sKJRqcnUJRPlg0uV2pZqDSfbJ1vaMJjUSl2mVeQPI-GbIuIpP1Q4PjVccaYXon08zUcghd26fR80x9fmudR3JXhlfU1i6O7oHg39otuvjNHFwGDiESJ2GGz5txbCETiNWNGkwS4Z3tHl5xqTFN8Hwschrxio1FwTh5xZ1B3o0B-IlKyLTbr4r1sR2d-OvS47xfEo1SRnqE4fnftMmwXi7U9z4_OrgB7-zK5ZjB8UEqg3VImuV9k5MzOD3ibuU9zoI"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Sep</span>
+<span class="block text-lg font-bold">22</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Baking, Savory</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Rustic Tomato Galette</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>Heirloom tomatoes baked in a flaky, free-form crust with fresh herbs and goat cheese.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-[3/4]">
+<img alt="Spicy Basil Noodles" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOLaVpKwm61UXGCRWv8ziEP7LxE3NE4Csm9W4cXwR3-VgesSxeFuyIWKhfanX1LW2l340Me0EpQ3tFZDUVKV5BswuelfCD03kzhPR85SPaWo7PbAWteb_jA32um7ylz--SjSQlAqdJd1hV20a_HlDgMKnwSPYgi5_VBy_jrkUyoRs48x6CWTQsYyZ9p_qB1BlL5HlqHvfQ92j3ufl1JfbbNW405mikTRo75dEHxxJhWm0v3jhyaqaUCbVoyrXjPlfKQs3_qWp1eRQ"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Oct</span>
+<span class="block text-lg font-bold">10</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Asian, Quick Meals</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Spicy Basil Noodles</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>Wok-tossed noodles with fiery chili, garlic, and sweet Thai basil for an unforgettable flavor explosion.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 7 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-square">
+<img alt="Lemon Ricotta Pancakes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkzWLuyr5Ih5lSqrZg5eZ9J9YrDA2nBIhRsRpfwgNxabRRM1ohQdnUgCX6_UXMUWPC-lIsBkj5yg3oshJQ1xzf5o8zBniIQNOvWNbf-k5vx8mzkaf5QDxG3twhI5KJh8I6vSOnmn_tmn0dGhSW946GMQ3WqudIAqqEEcu-gb5sXf_YVCoNu1uVtVNTQrN7idpKX6Y-TH-B-ew-YVpL7HySolk99TPr0H3Vic0vS5WcFAP0qr0yeZjNPveqxO_X18cHx7-0qfmSrG4"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Nov</span>
+<span class="block text-lg font-bold">03</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Breakfast, Sweet</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Lemon Ricotta Pancakes</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>Fluffy, zesty pancakes that melt in your mouth, served with a generous drizzle of warm maple syrup.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 8 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-[4/3]">
+<img alt="Miso Glazed Salmon" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8sNAV91ALQc_KH-Bq2S7kDdfV-DKt71BsZ84RP_zEnEiUK1EDy6lO4-p6Cp1B53V71ZKRajeROxNWC548lfA39HV4_tBIAEfMOLCSMxifCvVez5cRyj-5hDlYUKHcFy2xyUT-FL4-H9R3iTovl7x-ZjLDnnRrRjr5pcr8H_hGFmEDujVHabhKIOjW3QNlYyfXU456vw_fYw7qWxf4Y1oifXMGXzX_dlvZCFkBxqXmE5ENva1cJcA7E6PS-0loHXcfImKatPhNSSQ"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Dec</span>
+<span class="block text-lg font-bold">15</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Seafood, Healthy</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Miso Glazed Salmon</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>Perfectly roasted salmon fillets with a sweet and savory umami glaze, served over fluffy rice.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+<!-- Card 9 -->
+<article class="break-inside-avoid bg-[#f9f5ed] rounded-lg overflow-hidden shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative">
+<div class="relative w-full overflow-hidden aspect-[3/4]">
+<img alt="Chocolate Lava Cake" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF8oh_Mly5UcFTou-0GYAqntO8lxSmHSX0sWDKSgadbp-MnEst24F2XTE4mAFr8EvVzR1xNNu2BPzcFLsXhcv3Gl3uhjnMBda_l9Ly2KPs43digbSVnO4jNaUaXgrh10Q3lfl8FNiz77-o6NATNi2_2LVxGXTKScWZcj0ODj8PS0aA3Hh1VUG1f-MOHVemGKnjFveo8IAPEKyjSpVOT_ApUkjiWyZlwIIYmiGhNEPFwkHW7B5FOpSa7E0fa7hMmTOaTmqIBRK70wU"/>
+<div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-16 h-16 bg-surface-container-low text-on-surface flex flex-col items-center justify-center rotate-45 shadow-md border-4 border-[#f9f5ed]">
+<div class="-rotate-45 text-center leading-tight">
+<span class="block text-[10px] font-bold uppercase tracking-wider">Jan</span>
+<span class="block text-lg font-bold">20</span>
+</div>
+</div>
+</div>
+<div class="p-8 pt-12 flex flex-col flex-grow items-center text-center">
+<p class="font-label-sm text-label-sm text-gray-500 mb-2 uppercase tracking-widest">Desserts, Baking</p>
+<h3 class="font-headline-lg text-headline-md text-[#a85a3c] mb-4">Chocolate Lava Cake</h3>
+<div class="font-body-md text-body-md text-gray-800 mb-6">
+<p>Decadent, rich chocolate cake with a molten, gooey center that flows out with the very first bite.</p>
+</div>
+<a class="mt-auto font-label-lg text-label-lg text-[#a85a3c] hover:text-primary transition-colors uppercase tracking-widest" href="#">READ MORE...</a>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Newsletter / Footer Section -->
+<footer class="bg-surface-dim dark:bg-surface-dim relative overflow-hidden">
+<!-- Newsletter CTA Overlay -->
+<div class="relative z-20 bg-background/90 py-16 md:py-24 border-y border-outline-variant/30 backdrop-blur-sm">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img alt="Dark background texture" class="w-full h-full object-cover" data-alt="A dark, moody abstract background texture resembling a slate cutting board dusted with fine flour and scattered peppercorns. Subtle, diffused lighting creates a sense of depth and tactile surface, providing a premium, understated backdrop for typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmpREBp2Y2qN5XCUenkYo6JzUNmaxuhyBX4uAUzdnynUeozcf4UF6wae3A_ghtlHRxYoeJrsp3TdPe3c7cnYEaqDV4_q6UuTiF7yHZnkibcGbK0wC3gsQz9zSWFX2cXJs-qC0U7a1680w64qWAYg8s3d4ixnYV2CSe9VxnxFO0BItWrMCpZvLjnZWQk0WZ5XVmUVutHFbebAK6VGAgfZIFf9ieh-A0fP9OyrPJuw0_2oiFsCukbnlpVzHlFZfEj9c4ezHk_htLhE0"/>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-4">
+        Join Foodblogger – Food Stories in Your Inbox
+      </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+        Trending food updates | Healthy diet tips | World cuisine articles
+      </p>
+<div class="flex flex-col sm:flex-row w-full max-w-2xl gap-4 items-center">
+<div class="flex-grow flex items-center bg-white rounded-lg px-4 py-2 w-full">
+<span class="material-symbols-outlined text-gray-500 mr-2">search</span>
+<input class="bg-transparent border-none outline-none text-gray-800 placeholder-gray-500 w-full font-body-md text-body-md focus:ring-0 p-2" placeholder="Enter your email address..." type="email"/>
+<button class="material-symbols-outlined text-gray-500 hover:text-gray-800 ml-2">close</button>
+</div>
+<button class="bg-red-600 hover:bg-red-700 text-white font-label-lg text-label-lg uppercase tracking-wider py-4 px-8 rounded-lg flex items-center gap-2 whitespace-nowrap transition-colors shadow-lg w-full sm:w-auto justify-center">
+<span class="material-symbols-outlined">notifications_active</span>
+          SUBSCRIBE
+        </button>
+</div>
+</div>
+</div>
+<!-- Main Footer Links -->
+<div class="bg-surface-container-low w-full py-16 px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8">
+<!-- Brand Column -->
+<div class="lg:col-span-1 flex flex-col items-center lg:items-start text-center lg:text-left">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-4xl">restaurant_menu</span>
+<span class="font-display-md text-display-md text-on-surface tracking-tighter">Foodblogger</span>
+</div>
+</div>
+<!-- Links Columns -->
+<div class="lg:col-span-4 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Explore</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Trending Food</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>World Cuisine</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Diet Food</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Recipes</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Categories</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Indian Food</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Street Food</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Healthy Food</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Desserts</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Snacks</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Company</h4>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>About</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Blog</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Contact</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2" href="#"><span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>Disclaimer</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-6">Follow us</h4>
+<div class="flex gap-4 items-center">
+<a class="w-10 h-10 rounded-full border border-on-surface flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary-container hover:border-primary-container transition-all" href="#">
+<span class="material-symbols-outlined">play_arrow</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-on-surface flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary-container hover:border-primary-container transition-all" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-on-surface flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary-container hover:border-primary-container transition-all" href="#">
+<span class="material-symbols-outlined">thumb_up</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-on-surface flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary-container hover:border-primary-container transition-all" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-outline-variant/30 text-center font-body-md text-body-md text-on-surface-variant">
+      © 2024 Foodblogger. All rights reserved.
+    </div>
+</div>
+</footer>
+</body></html>

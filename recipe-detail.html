@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Herb-Roasted Spring Chicken - Frycuisine</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Work+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#474746",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "secondary-container": "#474746",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-secondary": "#303030",
+                        "surface-container": "#201f1f",
+                        "surface": "#131313",
+                        "on-primary-container": "#5d2f00",
+                        "tertiary": "#c8c6c5",
+                        "primary": "#ffb77d",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#dbc2b0",
+                        "surface-container-low": "#1c1b1b",
+                        "primary-container": "#f28c28",
+                        "tertiary-fixed": "#e4e2e1",
+                        "surface-variant": "#353534",
+                        "tertiary-container": "#a7a5a5",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-primary-fixed-variant": "#6e3900",
+                        "background": "#131313",
+                        "inverse-on-surface": "#313030",
+                        "inverse-primary": "#914d00",
+                        "on-primary-fixed": "#2f1500",
+                        "on-surface": "#e5e2e1",
+                        "surface-dim": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed-dim": "#ffb77d",
+                        "primary-fixed": "#ffdcc3",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface-tint": "#ffb77d",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-bright": "#393939",
+                        "secondary": "#c8c6c5",
+                        "surface-container-highest": "#353534",
+                        "surface-container-high": "#2a2a2a",
+                        "on-tertiary-container": "#3b3b3b",
+                        "outline": "#a38c7c",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-error": "#690005",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary": "#303030",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#554336",
+                        "on-primary": "#4d2600"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "max-width": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Work Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Work Sans"],
+                        "label-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #121212; color: #e5e2e1; }
+        .glass-overlay { background: rgba(30, 30, 30, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .ghost-border { border: 1px solid rgba(255, 255, 255, 0.1); }
+        .recipe-list-item { border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .recipe-list-item:hover { background-color: rgba(255, 255, 255, 0.02); }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-background/80 backdrop-blur-md">
+<nav class="flex justify-between items-center max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-base">
+<a class="font-headline-lg text-headline-lg md:text-headline-lg font-bold text-primary dark:text-primary-fixed tracking-tight" href="#">Frycuisine</a>
+<ul class="hidden md:flex items-center gap-8">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md text-label-md uppercase" href="#">Home</a></li>
+<li><a class="text-primary border-b-2 border-primary pb-1 font-bold font-label-md text-label-md uppercase" href="#">Recipes</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md text-label-md uppercase" href="#">About</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-md text-label-md uppercase" href="#">Contact</a></li>
+</ul>
+<div class="flex items-center gap-4">
+<button aria-label="Search" class="text-primary dark:text-primary-fixed hover:text-primary-container transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="flex-grow w-full max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop pb-24">
+<!-- Hero Section -->
+<section class="relative mt-8 rounded-DEFAULT md:rounded-lg overflow-hidden h-[512px] md:h-[665px]">
+<img alt="Herb-Roasted Spring Chicken" class="absolute inset-0 w-full h-full object-cover" data-alt="A beautifully plated herb-roasted whole spring chicken on a dark rustic ceramic platter, surrounded by roasted root vegetables and fresh rosemary sprigs. The scene is lit with moody, dramatic cinematic lighting typical of high-end food photography, deep black background with a spotlight on the golden, crispy skin of the chicken. A minimalist dark aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvnvj8_yszn7baC80KsZBIDF_ktJeT7k2KGD88RuSWqgwxqH6ynQlOBPJIWDLmXoJHDS5cFktcnbRW_R1CkF8F7bDEPcdxII6ogtKIb_DUH_xEsIz87RMkrza7aGq8yr4_9fHULlMCYHHTO9z-5VeUxMOYasretObeXbkcovt7cHpHiTLOaolfhLnPveWeEPuMOjcDoyCCDS8sp_bkZFMmojtJDrZcOmW5d2-JcmdehoDIqoqbLkEMIUgKTPjvz8ACAR095THD9UE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 md:p-16">
+<div class="flex gap-2 mb-4">
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1 rounded-full font-label-md text-label-md uppercase tracking-wider text-xs">Poultry</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-1 rounded-full font-label-md text-label-md uppercase tracking-wider text-xs">Dinner</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-background mb-4">Herb-Roasted Spring Chicken</h1>
+<div class="flex flex-wrap gap-6 text-on-surface-variant font-body-md text-body-md mt-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 0;">schedule</span>
+<span>Prep: 20 mins</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 0;">oven_gen</span>
+<span>Cook: 1 hr 15 mins</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 0;">speed</span>
+<span>Intermediate</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 0;">restaurant</span>
+<span>Serves 4</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mt-16">
+<!-- Ingredients Sidebar -->
+<aside class="lg:col-span-4 order-2 lg:order-1">
+<div class="bg-surface-container rounded-DEFAULT p-8 ghost-border sticky top-32">
+<h2 class="font-headline-md text-headline-md text-primary mb-6 border-b border-surface-variant pb-4">Ingredients</h2>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface">
+<li class="flex items-start gap-3 recipe-list-item py-2">
+<input class="mt-1 w-5 h-5 rounded border-surface-variant bg-surface-container-low text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox"/>
+<span>1 whole spring chicken (approx. 3.5 lbs)</span>
+</li>
+<li class="flex items-start gap-3 recipe-list-item py-2">
+<input class="mt-1 w-5 h-5 rounded border-surface-variant bg-surface-container-low text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox"/>
+<span>2 tbsp unsalted butter, softened</span>
+</li>
+<li class="flex items-start gap-3 recipe-list-item py-2">
+<input class="mt-1 w-5 h-5 rounded border-surface-variant bg-surface-container-low text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox"/>
+<span>1 lemon, halved</span>
+</li>
+<li class="flex items-start gap-3 recipe-list-item py-2">
+<input class="mt-1 w-5 h-5 rounded border-surface-variant bg-surface-container-low text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox"/>
+<span>4 sprigs fresh rosemary</span>
+</li>
+<li class="flex items-start gap-3 recipe-list-item py-2">
+<input class="mt-1 w-5 h-5 rounded border-surface-variant bg-surface-container-low text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox"/>
+<span>6 cloves garlic, smashed</span>
+</li>
+<li class="flex items-start gap-3 recipe-list-item py-2">
+<input class="mt-1 w-5 h-5 rounded border-surface-variant bg-surface-container-low text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox"/>
+<span>Sea salt and freshly ground black pepper</span>
+</li>
+</ul>
+<button class="w-full mt-8 bg-primary-container hover:bg-primary text-on-primary-fixed-variant font-label-md text-label-md uppercase py-4 rounded-full transition-colors flex justify-center items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_shopping_cart</span>
+                        Add to List
+                    </button>
+</div>
+</aside>
+<!-- Instructions -->
+<div class="lg:col-span-8 order-1 lg:order-2">
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
+                    A classic preparation elevated through technique. This herb-roasted chicken guarantees crispy skin and succulent meat. The key lies in thoroughly drying the bird and generously applying compound butter under the skin. Perfect for a refined Sunday dinner.
+                </p>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Preparation</h2>
+<div class="space-y-12">
+<!-- Step 1 -->
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary font-headline-md text-xl">1</div>
+<div>
+<h3 class="font-headline-md text-xl text-on-background mb-2">Prepare the Chicken</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                Preheat your oven to 425°F (220°C). Remove the chicken from the refrigerator 30 minutes before roasting to allow it to come to room temperature. Pat the chicken completely dry inside and out with paper towels. This is crucial for achieving crispy skin.
+                            </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary font-headline-md text-xl">2</div>
+<div>
+<h3 class="font-headline-md text-xl text-on-background mb-2">Season and Stuff</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                Generously season the cavity with salt and pepper. Stuff the cavity with the lemon halves, garlic cloves, and rosemary sprigs. Carefully loosen the skin over the breasts and gently massage half of the softened butter underneath.
+                            </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary font-headline-md text-xl">3</div>
+<div>
+<h3 class="font-headline-md text-xl text-on-background mb-2">Roast</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                Truss the chicken if desired. Rub the outside with the remaining butter and season liberally with salt and pepper. Place breast-side up in a roasting pan. Roast for about 1 hour to 1 hour 15 minutes, or until the juices run clear when the thickest part of the thigh is pierced.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Chef's Tips -->
+<div class="mt-16 glass-overlay p-8 rounded-DEFAULT relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-20">
+<span class="material-symbols-outlined text-8xl" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+</div>
+<h3 class="font-headline-md text-xl text-primary-fixed mb-4 relative z-10 flex items-center gap-2">
+<span class="material-symbols-outlined">lightbulb</span>
+                        Chef's Notes
+                    </h3>
+<p class="font-body-md text-body-md text-on-surface-variant relative z-10 italic">
+                        "For an even crispier skin, try air-drying the chicken uncovered in the refrigerator overnight before roasting. If the breast begins to brown too quickly in the oven, tent it loosely with aluminum foil for the last 20 minutes of cooking."
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant w-full py-16 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop text-center md:text-left">
+<div class="mb-8 md:mb-0">
+<span class="font-headline-md text-headline-md font-bold text-primary block mb-2">Frycuisine</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Elevating everyday dining.</p>
+</div>
+<div class="mb-8 md:mb-0 flex justify-center md:justify-start gap-6 font-label-md text-label-md">
+<a class="text-on-surface-variant hover:text-secondary transition-colors uppercase" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors uppercase" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors uppercase" href="#">Cookie Policy</a>
+</div>
+<div class="flex justify-center md:justify-end items-center font-body-md text-body-md text-on-surface-variant text-sm">
+                © 2024 Frycuisine. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

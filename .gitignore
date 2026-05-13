@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+.superpowers/
+*.log
+*.png
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/plugins/
+wp-content/themes/twentytwentyfive/
+wp-content/themes/twentytwentyfour/
+wp-content/themes/twentytwentythree/
+wp-content/themes/frycuisine/assets/css/style.css
+wp-content/themes/frycuisine/node_modules/
+wp-content/themes/frycuisine/package-lock.json

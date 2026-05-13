@@ -1,0 +1,12 @@
+{
+  "name": "frycuisine",
+  "version": "1.0.0",
+  "description": "FryCuisine WordPress Theme",
+  "scripts": {
+    "build:css": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --minify",
+    "watch:css": "tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
